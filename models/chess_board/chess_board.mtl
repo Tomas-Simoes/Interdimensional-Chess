@@ -1,0 +1,46 @@
+# Blender 5.0.0 MTL File: 'chess_board.blend'
+# www.blender.org
+
+newmtl base_m.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_9.001.png
+map_Bump -bm 1.000000 textures/Image_11.001.png
+
+newmtl levels_m.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_0.001.png
+map_Bump -bm 1.000000 textures/Image_2.001.png
+
+newmtl pillars_m.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_3.001.png
+map_Bump -bm 1.000000 textures/Image_5.001.png
+
+newmtl spine_m.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Image_6.001.png
+map_Bump -bm 1.000000 textures/Image_8.001.png
